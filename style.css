@@ -1,0 +1,108 @@
+.delius-unicase-regular {
+    font-family: "Delius Unicase", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .delius-unicase-bold {
+    font-family: "Delius Unicase", cursive;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: white;
+}
+
+#landing-2 {
+    font-family: "Delius Unicase", cursive;
+    font-size: 80px;
+}
+
+.landing-3{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#about-2, .about-3, .edu-1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 60px;
+}
+
+#edu-2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 60px;
+    font-style: italic;
+}
+
+.span-1 {
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+
+.about-4 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 60px;
+    color: gray;
+}
+
+#about-head {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+}
+
+.painting {
+    width: 199px;
+    height: 300px;
+}
+
+.gym {
+    width: 310px;
+    height: 300px;
+}
+
+.dev {
+    width: 310px;
+    height: 300px;
+}
+
+#work-card, #bg-addable {
+    background-image: url('./images/pattern.png');
+}
+
+#jargon {
+    margin: 100px;
+}
+
+.aesthetic-contact {
+    padding: 50px;
+    border: 5px solid rgb(240, 240, 240);
+    border-radius: 10px;
+}
+
+.nav-link {
+    color: black;
+}
+
+.fs-4 {
+    background: radial-gradient(circle 70px, black 0%, white 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.extender {
+    height: 100px;
+}
+
+.eq-cards {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+}
